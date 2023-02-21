@@ -1,6 +1,6 @@
 # Documentation
 
-About
+This mod is intended to just improve the general experience of playing LifePlay.
 
 
 [[Navigation]]
