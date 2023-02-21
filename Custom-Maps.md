@@ -1,7 +1,6 @@
-Add additional rooms to various buildings.  These are *optional*.
+Add additional rooms to various buildings.  These are *optional*.   They are located in the `World` folder and are used by [[navigation]].
 
 (list of maps)
-
 
 
 ----
