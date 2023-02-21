@@ -25,6 +25,12 @@ To disable, use the in-game module manager, to remove completely delete the
 ltQualityOfLife folder from `LifePlay\Content\Modules` (relative to the LifePlay installation folder).
 
 
+## Support
+
+Bugs and request can be made on github.
+
+I cannot really offer much in the way of tech support, but if you see me in the LifePlay discord you can give it a try.
+
 
 
 ----
