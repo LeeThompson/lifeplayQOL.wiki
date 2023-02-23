@@ -3,11 +3,13 @@ Stock items are being used primarily as flags for alternate map layouts.
 
 # Location Flags
 
+These are items used as flags, mostly to enable actions.
+
 ## Player Home
 
 | ID | Name | Description |
 | -------- | -------- | -------- |
-| stock_in_backyard | In Backyard; Player is in backyard | Player is in their backyard |
+| `stock_in_backyard` | In Backyard; Player is in backyard | Player is in their backyard |
 
 
 # Item Flags
