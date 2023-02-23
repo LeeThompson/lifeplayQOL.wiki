@@ -10,6 +10,8 @@
 ----
 ## Rooms
 
+Rooms are not mapped to specific buildings, the initial room is always room 1.
+
 | Room | Description | Notes |
 | -------- | -------- | -------- |
 |  1 | Bedroom / Lobby / Etc | First Room |
