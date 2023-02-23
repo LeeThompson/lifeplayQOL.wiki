@@ -12,7 +12,9 @@ These are items used as flags, mostly to enable actions.
 | `stock_in_backyard` | In Backyard; Player is in backyard | Player is in their backyard |
 
 
-# Item Flags
+# Map Items
+
+These are stock items used to determine what map(s) are available.
 
 ## Player Home
 
