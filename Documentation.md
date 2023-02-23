@@ -1,3 +1,6 @@
+**Quality Of Life**
+> A LifePlay Module
+-----
 # Documentation
 
 This mod is intended to just improve the general experience of playing LifePlay.
