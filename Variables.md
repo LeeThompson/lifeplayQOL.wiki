@@ -4,7 +4,7 @@
 
 The module uses actor variables to track movement within a location and also, where possible, what building the Player is in since `getBuilding` is not available for the Player character.
 
-The location values are floats (as integers) and, unfortunately, you'll need to consult a table for their meaning.
+The location values are floats (as integers) and, unfortunately, you'll need to consult a [[table|Tables]] for their meaning.
 
 
 | Variable | Type | Description |
