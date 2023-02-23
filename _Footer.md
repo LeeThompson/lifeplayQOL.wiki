@@ -1,2 +1,2 @@
 ----
-[[Home]] ⋅ [[Documentation]] ⋅ [[Items]] ⋅ [[Variables]]
+[[Home]] ⋅ [[Documentation]] ⋅ [[Technical]]
