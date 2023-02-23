@@ -1,5 +1,5 @@
- # Quality Of Life
- ## A LifePlay Module
+**Quality Of Life**
+*A LifePlay Module*
  
  ### Technical Documentation
  
