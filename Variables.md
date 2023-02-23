@@ -9,6 +9,9 @@ The location values are floats (as integers) and, unfortunately, you'll need to 
 
 | Variable | Type | Description |
 | -------- | -------- | -------- |
+| `BUILDING_CURRENT` | Integer | Current Building |
+| `BUILDING_PREVIOUS` | Integer | Previous Building |
 | `BUILDING_LOCATION`     | Integer     | Current "Room"     |
-| `BUILDING_PREVIOUS_LOCATION`     | Integer     | Previous "Room"     |
+| `BUILDING_PREVIOUS_LOCATION`     | Integer     | Previous "Room"  |
+
 
