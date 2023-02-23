@@ -1,6 +1,5 @@
-> **Quality Of Life**
+**Quality Of Life**
 > A LifePlay Module
-
 -----
 
 
